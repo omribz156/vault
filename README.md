@@ -1,5 +1,7 @@
 # Vault
 
+[![Validate](https://github.com/omribz156/vault/actions/workflows/validate.yml/badge.svg)](https://github.com/omribz156/vault/actions/workflows/validate.yml)
+
 Practical agent workflows, skills, and small helpers I actually use.
 
 This repo is the canonical home for my public-facing agent material:
@@ -31,6 +33,12 @@ Install a skill into local Codex:
 scripts/install-codex-skill career-profile-overhaul
 ```
 
+Install all skills into local Codex:
+
+```bash
+scripts/install-all-codex-skills
+```
+
 ## Skills
 
 Skills live under category folders:
@@ -42,6 +50,11 @@ skills/<category>/<skill-name>/SKILL.md
 Current skills:
 
 - [career-profile-overhaul](./skills/career/career-profile-overhaul/SKILL.md) — Human-in-loop LinkedIn and CV overhaul workflow.
+- [code-simplifier](./skills/code-quality/code-simplifier/SKILL.md) — Behavior-preserving anti-slop implementation cleanup.
+- [slopper](./skills/code-quality/slopper/SKILL.md) — Read-only docs/code drift and cleanup-candidate audit.
+- [surface-proof](./skills/proof/surface-proof/SKILL.md) — Prove browser-visible changes with real targets, snapshots, and flow receipts.
+- [session-bootstrap](./skills/session/session-bootstrap/SKILL.md) — Start a repo session by reading maps, task truth, and relevant context.
+- [session-closeout](./skills/session/session-closeout/SKILL.md) — End work with verification, git, docs, task, coordination, and commit-note receipts.
 
 ## Install
 
@@ -70,6 +83,10 @@ For Claude-style plugin use, see:
 ```text
 .claude-plugin/plugin.json
 ```
+
+## Inspiration
+
+The repo shape is inspired by public agent-skill repositories such as [steipete/agent-scripts](https://github.com/steipete/agent-scripts) and [mattpocock/skills](https://github.com/mattpocock/skills). The skills here are my own workflows, distilled from real sessions.
 
 ## Hooks
 

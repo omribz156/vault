@@ -1,6 +1,11 @@
 {
   "name": "omribz-vault",
   "skills": [
-    "./skills/career/career-profile-overhaul"
+    "./skills/career/career-profile-overhaul",
+    "./skills/code-quality/code-simplifier",
+    "./skills/code-quality/slopper",
+    "./skills/proof/surface-proof",
+    "./skills/session/session-bootstrap",
+    "./skills/session/session-closeout"
   ]
 }
